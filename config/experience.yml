@@ -7,32 +7,32 @@ EDUCATION:
   items:
     - period: "2009 — 2013"
       institution: "Universitat de Barcelona"
-      description: "Bachelor's degree in Computer Engineering."
+      description: "<strong>Bachelor's degree in Computer Engineering.</strong><br>Knowledge of computers and algorithms as computational processes, including the underlying principles, software and hardware design, applications and the impact on society."
     - period: "2013 — 2014"
       institution: "Universitat Pompeu Fabra"
-      description: "Master's degree in Video Game Development and Design."
+      description: "<strong>Master's degree in Video Game Development and Design.</strong><br>Conceptualise, design and program video games and content for an interactive digital world."
     - period: "2022 — 2023"
       institution: "Udemy"
-      description: "Fundamentals of Flutter architecture, UI design, and interactive features for iOS and Android."
+      description: "<strong>Flutter mobile development.</strong><br>Fundamentals of Flutter architecture, UI design and interactive features for iOS and Android."
 
 EXPERIENCE:
   enabled: true
   label: "Professional Experience"
   items:
-    - position: "Junior Programmer (eKauri)"
+    - position: "Junior Programmer, R&D (eKauri)"
       company: "Barcelona Digital Technology Center"
       company_url: "https://eurecat.org/es/eurecat/"
       period: "2013 — 2014"
       description: >
-        Designed and developed a videoconference API based on WebRTC technology, supporting voice and video conference between Android and PC.<br>
+        <em>Technology center focused on research and innovation projects in the ICT sector.</em><br><br>
+        Design and development of a videoconference platform enabling voice and video calls between Android and PC.<br>
         <strong>Technologies:</strong> Java, Python, GAE, WSO2
         <br><br>
         </p>
         <p class="timeline-item-company">Intern (SAAPHO)</p>
         <span>2012 — 2013</span>
         <p class="timeline-text">
-        SAAPHO's architecture and services are aligned with the three primary pillars of the WHO Active Ageing framework: health, security and social participation (combating isolation).<br><br>
-        Developed the Social Gateway, giving seniors simplified email, social network portals (Facebook, Twitter and Google+) and streamlined media sharing.<br>
+        Development of the Social Gateway, giving seniors simplified access to email, social networks and media sharing.<br>
         <strong>Technologies:</strong> Spring Framework, Spring Social, Spring Security, MySQL, SOAP, Hibernate
         <br>
         <div style="display:flex; gap:10px; margin-top:10px;">
@@ -40,12 +40,14 @@ EXPERIENCE:
         </div>
         <br><br>
 
-    - position: "Gameplay / C++ Programmer"
+    - position: "C++ Gameplay Programmer"
       company: "Digital Legends Entertainment"
       company_url: "https://digital-legends.com/our-history"
       period: "2015 — 2016"
       description: >
-        Gameplay programmer on two shipped iOS titles, 'Afterpulse' and 'The Respawnables'. Built gameplay systems, game logic and the front-end menus and UI in C++ on the studio's in-house engine.<br>
+        <em>Barcelona studio specialized in high-quality action games for mobile devices.</em><br><br>
+        ● Gameplay programmer on two iOS titles released worldwide: Afterpulse and The Respawnables.<br>
+        ● Development of gameplay systems, game logic, and front-end menus and interfaces.<br><br>
         <strong>Technologies:</strong> C++ 11, Plastic SCM, Jira, Confluence
         <br>
         <div style="display:flex; gap:10px; margin-top:10px;">
@@ -59,7 +61,10 @@ EXPERIENCE:
       company_url: "https://unidesa.com/juego/manhattan-boom/"
       period: "2016 — 2018"
       description: >
-        Developed slot and bingo titles for regulated gaming cabinets. Built the new multi-bingo line launched commercially under the MyBingo brand, and maintained the existing game catalogue.
+        <em>One of Spain's leading gaming groups, designing and manufacturing slot and bingo machines for regulated markets.</em><br><br>
+        ● Development of slot and bingo games for regulated gaming cabinets.<br>
+        ● Creation of the new multi-bingo game line, launched commercially under the MyBingo brand.<br>
+        ● Maintenance and evolution of the existing game catalogue.<br>
         <br><strong>Technologies:</strong> C++, OpenGL, custom scripting language
         <br>
         <div style="display:flex; gap:10px; margin-top:10px; align-items:flex-start;">
@@ -68,12 +73,15 @@ EXPERIENCE:
         </div>
         <br><br>
 
-    - position: "Founder"
-      company: "Dragon Coins"
-      period: "2022 — 2024"
+    - position: "Founder (Side Project)"
+      company: "5AM Studio"
+      period: "2022 — Present"
       description: >
-        Founded 5AM Studio and shipped Dragon Coins, a free-to-play social slot-builder for Android and iOS, leading a team of 4. Spin-based core loop with base building, PvP raids and collectible card sets; progression and economy handled server-side.<br><br>
-        <strong>Responsibilities:</strong> Project management, technical leadership, backend development, game design and publisher negotiation.<br>
+        <em>Startup founded by highly experienced professionals from the mobile game sector, focused on developing free-to-play social games for Android and iOS.</em><br><br>
+        ● Founded the studio and led a team of 4 to launch Dragon Coins, a free-to-play social slot-builder game for Android and iOS.<br>
+        ● Designed the core experience: spin-based gameplay combined with base building, PvP raids and collectible card sets.<br>
+        ● Technical leadership and project management, including the server-side game economy and progression.<br>
+        ● Game design and negotiations with publishers.<br><br>
         <strong>Technologies:</strong> Unity, C#, Firebase, PlayFab
         <br>
         <div style="display:flex; gap:10px; margin-top:10px; align-items:flex-start;">
@@ -83,17 +91,18 @@ EXPERIENCE:
         </div>
         <br><br>
 
-    - position: "Software Development Team Lead"
+    - position: "Platform Tech Lead"
       company: "Win Systems"
       company_url: "https://winsysgroup.com/es/slot-machines/"
       period: "2020 — Present"
       description: >
-        ● Lead the development of the slot gaming platform and its core components, including Rendering, Math, Progressive, and Slot Core systems.<br>
-        ● Maintain and optimize the rendering pipeline, providing tools for Artists and QA teams.<br>
-        ● Lead the development of 2 new cabinets (Sublime, Rapsody XL).<br>
-        ● Maintain Windows Embedded images for different gaming hardware and cabinets.<br>
-        ● Lead the development and integration of hardware controllers and communication protocols for peripherals including NFC, addressable LEDs, ticket printers, bill acceptors, diverters, and coin acceptors<br>
-        ● Develop and maintain a Docker-based build pipeline for automated platform releases.
+        <em>Casino solutions provider for the global gaming industry, specialized in electronic roulette, slot machines and gaming systems.</em><br><br>
+        ● Leading the Platform team responsible for the slot gaming platform and its core systems: rendering, math, progressives and game logic.<br>
+        ● Driving the development of two new gaming cabinets, Sublime and Rapsody XL, from concept to market.<br>
+        ● Overseeing the integration of cabinet hardware and peripherals, from card readers and LED lighting to ticket printers and bill acceptors.<br>
+        ● Building an automated, Docker-based build and release pipeline that makes platform releases faster and more reliable.<br>
+        ● Data collection system for big data and analytics.<br>
+        ● Maintaining the Windows Embedded operating systems across the full range of gaming hardware.
         <br><br>
 
         <strong>Technologies:</strong> C#, DirectX 11, .NET Framework, .NET, Docker, Windows Embedded
@@ -109,14 +118,14 @@ EXPERIENCE:
         </div>
         <br>
         </p>
-        <p class="timeline-item-company">Senior C# Programmer</p>
+        <p class="timeline-item-company">Senior C#/C++ Developer</p>
         <span>2019 - 2020</span>
         <p class="timeline-text">
         ● Development of slot games, platform improvements and technological updates for the Spanish regulated market.<br>
         ● Design and continuous improvement of the software development, testing and deployment processes.<br>
-        ● Project management, design and development, internal certifications and CI/CD.<br>
-        ● Maintenance and evolution of the DirectX-based rendering layer used by the slot games.<br>
-        ● Development and release of a data collection system for big data and analytics.<br>
+        ● Project management, internal certifications and CI/CD.<br>
+        ● Evolution of the rendering layer used across the slot game library.<br>
+        ● Launch of a data collection system for big data and analytics.<br>
         <br>
         <strong>Technologies 2019:</strong> C#, DirectX 11, .NET Framework, .NET
         <br>
